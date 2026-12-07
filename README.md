@@ -22,7 +22,7 @@ Desarrolladora web con experiencia en automatización de procesos, análisis de 
 |---|---|---|---|
 | [Kanbi](https://github.com/claramontano/kanbi) | Kanban board con drag & drop | React · Tailwind · dnd-kit | [🔗](https://kanbi-topaz.vercel.app) |
 | [Finance Tracker](https://github.com/claramontano/finance-tracker) | Dashboard de finanzas con gráficas y modo oscuro | React · Tailwind · Recharts | [🔗](https://finance-tracker-green-psi.vercel.app) |
-| [Portfolio](https://github.com/claramontano/portfolio) | Portfolio personal | HTML · CSS · JS | [🔗](https://montanorodriguezclara.com) |
+| [Portfolio](https://github.com/claramontano/portfolio) | Portfolio personal | HTML · CSS · JS | [🔗]([https://montanorodriguezclara.com](https://claramontano.github.io/portfolio/)) |
 | [SignIn-SignUp](https://github.com/sergio-ab/SignIn-SignUp-) | App de autenticación en colaboración con Sergio | JavaScript | — |
 
 ## Encuéntrame
